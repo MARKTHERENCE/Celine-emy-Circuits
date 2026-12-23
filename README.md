@@ -35,7 +35,9 @@ Circuits of various guitar/bass amps and FX pedals. This list may expand over ti
    - Marshall JMP 1987 Lead 50w, incl. Mk2
    - Marshall MS-2 (LM386 Redesign)
      - Based on [teemuk's schematic diagram @ diyAudio]( https://www.diyaudio.com/community/threads/marshall-ms-2-redesigned-for-lm386.68823/ )
+     - Additional "High Gain" switch that jumpers two resistors at the input and BJT transistor stage.
    - Marshall Silver Jubilee 2550 & 2555
+   - Matchless DC-30
    - Orange Rockerverb 50w
    - Orange Thunderverb 50w
    - Peavey Decade (Preamp only)
