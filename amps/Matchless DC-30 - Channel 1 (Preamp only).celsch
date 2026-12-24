@@ -21,7 +21,7 @@
     <PARAM id="knob7" value="0.0"/>
     <PARAM id="knob8" value="0.5"/>
     <PARAM id="knob9" value="0.5"/>
-    <PARAM id="output" value="-32.20000076293945"/>
+    <PARAM id="output" value="-37.79999923706055"/>
   </PARAMETERS>
   <SCHEMATIC>
     <ELEMENT id="3" type="1" x="0" y="-8" orientation="0" mirrored="0" value="0.0"
@@ -39,7 +39,7 @@
     <ELEMENT id="27" type="11" x="71" y="-5" orientation="0" mirrored="0"
              value="0.0" modelId="celine:triode-12ax7-jj" label="" taper="0"
              polarised="0" closed="1"/>
-    <ELEMENT id="28" type="3" x="71" y="-24" orientation="0" mirrored="0"
+    <ELEMENT id="28" type="3" x="71" y="-12" orientation="0" mirrored="1"
              value="100000.0" label="" taper="0" polarised="0" closed="1"/>
     <ELEMENT id="29" type="11" x="77" y="-5" orientation="0" mirrored="1"
              value="0.0" modelId="celine:triode-12ax7-jj" label="" taper="0"
@@ -58,32 +58,14 @@
              label="" taper="0" polarised="0" closed="1"/>
     <ELEMENT id="36" type="0" x="74" y="14" orientation="0" mirrored="0" value="0.0"
              label="" taper="0" polarised="0" closed="1"/>
-    <ELEMENT id="37" type="8" x="74" y="-30" orientation="2" mirrored="0"
+    <ELEMENT id="37" type="8" x="74" y="-18" orientation="2" mirrored="0"
              value="308.0" label="" taper="0" polarised="0" closed="1"/>
-    <ELEMENT id="38" type="0" x="74" y="-36" orientation="2" mirrored="0"
+    <ELEMENT id="38" type="0" x="74" y="-24" orientation="2" mirrored="0"
              value="0.0" label="" taper="0" polarised="0" closed="1"/>
-    <ELEMENT id="39" type="4" x="81" y="-21" orientation="3" mirrored="0"
-             value="4.7e-8" label="" taper="0" polarised="0" closed="1"/>
-    <ELEMENT id="40" type="6" x="84" y="-18" orientation="0" mirrored="0"
-             value="250000.0" controlOrder="3" label="Cut" taper="1" polarised="0"
-             closed="1" controlPosition="0.5"/>
-    <ELEMENT id="41" type="4" x="84" y="-12" orientation="0" mirrored="0"
-             value="2.2e-9" label="" taper="0" polarised="0" closed="1"/>
     <ELEMENT id="42" type="4" x="81" y="-9" orientation="3" mirrored="0" value="4.7e-8"
              label="" taper="0" polarised="0" closed="1"/>
-    <ELEMENT id="43" type="6" x="90" y="-18" orientation="0" mirrored="0"
-             value="1.0e6" controlOrder="4" label="Master" taper="1" polarised="0"
-             closed="1" controlPosition="0.5"/>
-    <ELEMENT id="44" type="7" x="90" y="-12" orientation="0" mirrored="0"
-             value="0.0" controlOrder="5" label="Pull MV" taper="0" polarised="0"
-             closed="0"/>
-    <ELEMENT id="46" type="3" x="98" y="-15" orientation="0" mirrored="0"
-             value="220000.0" label="" taper="0" polarised="0" closed="1"/>
-    <ELEMENT id="47" type="0" x="98" y="-7" orientation="0" mirrored="0" value="0.0"
-             label="" taper="0" polarised="0" closed="1"/>
-    <ELEMENT id="72" type="2" x="101" y="-21" orientation="0" mirrored="0"
-             value="0.0" label="" taper="0" polarised="0" closed="1" cab="0"
-             cabFile=""/>
+    <ELEMENT id="72" type="2" x="87" y="-9" orientation="0" mirrored="0" value="0.0"
+             label="" taper="0" polarised="0" closed="1" cab="0" cabFile=""/>
     <ELEMENT id="81" type="11" x="13" y="-8" orientation="0" mirrored="0"
              value="0.0" modelId="celine:triode-12ax7-jj" label="" taper="0"
              polarised="0" closed="1"/>
@@ -177,29 +159,14 @@
     <WIRE id="54" x1="81" y1="5" x2="79" y2="5"/>
     <WIRE id="56" x1="81" y1="10" x2="81" y2="12"/>
     <WIRE id="57" x1="74" y1="10" x2="74" y2="12"/>
-    <WIRE id="58" x1="71" y1="-22" x2="71" y2="-8"/>
+    <WIRE id="58" x1="71" y1="-10" x2="71" y2="-8"/>
     <WIRE id="59" x1="77" y1="-10" x2="77" y2="-8"/>
-    <WIRE id="60" x1="71" y1="-26" x2="71" y2="-27"/>
-    <WIRE id="61" x1="71" y1="-27" x2="77" y2="-27"/>
-    <WIRE id="62" x1="77" y1="-27" x2="77" y2="-14"/>
-    <WIRE id="63" x1="74" y1="-27" x2="74" y2="-28"/>
-    <WIRE id="64" x1="74" y1="-32" x2="74" y2="-34"/>
-    <WIRE id="65" x1="71" y1="-21" x2="79" y2="-21"/>
+    <WIRE id="60" x1="71" y1="-14" x2="71" y2="-15"/>
+    <WIRE id="61" x1="71" y1="-15" x2="77" y2="-15"/>
+    <WIRE id="62" x1="77" y1="-15" x2="77" y2="-14"/>
+    <WIRE id="63" x1="74" y1="-15" x2="74" y2="-16"/>
+    <WIRE id="64" x1="74" y1="-20" x2="74" y2="-22"/>
     <WIRE id="66" x1="77" y1="-9" x2="79" y2="-9"/>
-    <WIRE id="67" x1="83" y1="-21" x2="99" y2="-21"/>
-    <WIRE id="68" x1="90" y1="-21" x2="90" y2="-20"/>
-    <WIRE id="69" x1="84" y1="-21" x2="84" y2="-20"/>
-    <WIRE id="70" x1="83" y1="-9" x2="90" y2="-9"/>
-    <WIRE id="71" x1="90" y1="-9" x2="90" y2="-10"/>
-    <WIRE id="72" x1="84" y1="-10" x2="84" y2="-9"/>
-    <WIRE id="73" x1="84" y1="-16" x2="84" y2="-14"/>
-    <WIRE id="74" x1="84" y1="-15" x2="88" y2="-15"/>
-    <WIRE id="75" x1="88" y1="-15" x2="88" y2="-18"/>
-    <WIRE id="76" x1="88" y1="-18" x2="87" y2="-18"/>
-    <WIRE id="77" x1="90" y1="-16" x2="90" y2="-14"/>
-    <WIRE id="79" x1="94" y1="-21" x2="94" y2="-18"/>
-    <WIRE id="80" x1="94" y1="-18" x2="93" y2="-18"/>
-    <WIRE id="81" x1="98" y1="-21" x2="98" y2="-17"/>
     <WIRE id="173" x1="13" y1="-17" x2="13" y2="-19"/>
     <WIRE id="174" x1="13" y1="-13" x2="13" y2="-11"/>
     <WIRE id="175" x1="8" y1="-8" x2="10" y2="-8"/>
@@ -252,6 +219,6 @@
     <WIRE id="225" x1="60" y1="-5" x2="62" y2="-5"/>
     <WIRE id="226" x1="61" y1="-5" x2="61" y2="-4"/>
     <WIRE id="227" x1="61" y1="0" x2="61" y2="2"/>
-    <WIRE id="228" x1="98" y1="-13" x2="98" y2="-9"/>
+    <WIRE id="228" x1="83" y1="-9" x2="85" y2="-9"/>
   </SCHEMATIC>
 </CELINESCHEMATIC>
