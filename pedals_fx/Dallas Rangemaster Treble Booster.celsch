@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<CELINESCHEMATIC celineVersion="1.0.0">
+<CELINESCHEMATIC celineVersion="1.5.2">
   <PARAMETERS>
     <PARAM id="bypass" value="0.0"/>
     <PARAM id="channels" value="3.0"/>
@@ -62,6 +62,12 @@
              label="" taper="0" polarised="0" closed="1"/>
     <ELEMENT id="19" type="0" x="24" y="3" orientation="0" mirrored="0" value="0.0"
              label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="20" type="18" x="10" y="-17" orientation="0" mirrored="0"
+             value="0.0" label="Dallas Rangemaster Treble Booster" taper="0"
+             polarised="0" closed="1"/>
+    <ELEMENT id="21" type="18" x="14" y="-15" orientation="0" mirrored="0"
+             value="0.0" label="https://fuzzcentral.ssguitar.com/rangemaster.php"
+             taper="0" polarised="0" closed="1"/>
     <WIRE id="1" x1="2" y1="-8" x2="2" y2="-6"/>
     <WIRE id="2" x1="2" y1="0" x2="4" y2="0"/>
     <WIRE id="3" x1="9" y1="-2" x2="9" y2="1"/>

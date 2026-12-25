@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<CELINESCHEMATIC celineVersion="1.0.0">
+<CELINESCHEMATIC celineVersion="1.5.2">
   <PARAMETERS>
     <PARAM id="bypass" value="0.0"/>
     <PARAM id="channels" value="3.0"/>
@@ -81,6 +81,12 @@
              label="" taper="0" polarised="0" closed="1"/>
     <ELEMENT id="28" type="8" x="44" y="-10" orientation="0" mirrored="0"
              value="9.0" label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="29" type="18" x="5" y="-17" orientation="0" mirrored="0"
+             value="0.0" label="Jordan Boss Tone 3" taper="0" polarised="0"
+             closed="1"/>
+    <ELEMENT id="30" type="18" x="25" y="-15" orientation="0" mirrored="0"
+             value="0.0" label="https://vero-p2p.blogspot.com/2021/01/jordan-boss-tone-point-to-point-layout.html"
+             taper="0" polarised="0" closed="1"/>
     <WIRE id="1" x1="2" y1="0" x2="3" y2="0"/>
     <WIRE id="2" x1="3" y1="0" x2="3" y2="1"/>
     <WIRE id="3" x1="3" y1="5" x2="3" y2="7"/>
