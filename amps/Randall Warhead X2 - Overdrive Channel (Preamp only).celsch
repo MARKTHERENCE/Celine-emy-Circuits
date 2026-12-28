@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<CELINESCHEMATIC celineVersion="1.3.0">
+<CELINESCHEMATIC celineVersion="1.5.2">
   <PARAMETERS>
     <PARAM id="bypass" value="0.0"/>
     <PARAM id="channels" value="3.0"/>
@@ -21,7 +21,7 @@
     <PARAM id="knob7" value="0.5"/>
     <PARAM id="knob8" value="0.5"/>
     <PARAM id="knob9" value="0.5"/>
-    <PARAM id="output" value="-1.200000762939453"/>
+    <PARAM id="output" value="-1.399997711181641"/>
   </PARAMETERS>
   <SCHEMATIC>
     <ELEMENT id="1" type="1" x="0" y="0" orientation="0" mirrored="0" value="0.0"
@@ -344,9 +344,11 @@
     <ELEMENT id="182" type="0" x="131" y="9" orientation="0" mirrored="0"
              value="0.0" label="" taper="0" polarised="0" closed="1"/>
     <ELEMENT id="183" type="20" x="36" y="0" orientation="1" mirrored="0"
-             value="0.0" label="Fry" taper="0" polarised="0" closed="0"/>
+             value="0.0" label="Fry" taper="0" polarised="0" closed="0" action="0"
+             switchPosition="0"/>
     <ELEMENT id="184" type="20" x="81" y="0" orientation="3" mirrored="1"
-             value="0.0" label="Fry" taper="0" polarised="0" closed="0"/>
+             value="0.0" label="Fry" taper="0" polarised="0" closed="0" action="0"
+             switchPosition="0"/>
     <WIRE id="2" x1="3" y1="0" x2="3" y2="3"/>
     <WIRE id="3" x1="1" y1="4" x2="1" y2="3"/>
     <WIRE id="4" x1="1" y1="3" x2="5" y2="3"/>
