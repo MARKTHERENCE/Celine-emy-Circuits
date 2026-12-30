@@ -41,6 +41,8 @@ Circuits of various guitar/bass amps and FX pedals. This list may expand over ti
    - Orange Rockerverb 50w
    - Orange Thunderverb 50w
    - Peavey Decade (Preamp only)
+   - Peavey Series 260 Standard PA (Preamp only)
+     - Model 1 has a 3-band master EQ, while Model 2 has a 2-band master EQ.
    - Randall RG100 (Preamp only)
    - Randall RGT100
    - Randall Warhead X2 (Preamp only)
