@@ -10,8 +10,9 @@ Schematic files drawn for use with [Céline]( https://celine-audio.github.io/Cel
 Circuits of various guitar/bass amps and FX pedals. This list may expand over time.
 
  - ## Pedals & Effectors
-   - Ao Drive (Boss BD-1 Blues Driver Style Op-Amp Clone)
-     - High gain with discrete JFET transistors does not seem to work. They are replaced with NE5532 op-amps instead.
+   - Ao Drive
+     - Blues Driver clone with op-amp topology. Has higher gain as a result.
+   - Boss BD-2 Blues Driver
    - Boss DS-1 Distortion
    - Boss HM-2 Heavy Metal
    - Dallas Rangemaster Treble Booster
