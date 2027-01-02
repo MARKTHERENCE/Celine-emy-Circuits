@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<CELINESCHEMATIC celineVersion="1.3.0">
+<CELINESCHEMATIC celineVersion="1.5.2">
   <PARAMETERS>
     <PARAM id="bypass" value="0.0"/>
     <PARAM id="channels" value="3.0"/>
@@ -76,10 +76,6 @@
     <ELEMENT id="26" type="12" x="69" y="20" orientation="0" mirrored="0"
              value="9.0" valueB="-9.0" modelId="celine:opamp-jrc4558" label=""
              taper="0" polarised="0" closed="1"/>
-    <ELEMENT id="28" type="0" x="17" y="10" orientation="2" mirrored="1" value="0.0"
-             label="" taper="0" polarised="0" closed="1"/>
-    <ELEMENT id="30" type="0" x="61" y="10" orientation="2" mirrored="1" value="0.0"
-             label="" taper="0" polarised="0" closed="1"/>
     <ELEMENT id="31" type="4" x="69" y="26" orientation="3" mirrored="1" value="1.0e-10"
              label="" taper="0" polarised="0" closed="1"/>
     <ELEMENT id="32" type="3" x="69" y="31" orientation="3" mirrored="1" value="1000.0"
@@ -109,12 +105,54 @@
     <ELEMENT id="43" type="6" x="87" y="23" orientation="0" mirrored="0" value="100000.0"
              controlOrder="3" label="Volume" taper="1" polarised="0" closed="1"
              controlPosition="0.5"/>
-    <ELEMENT id="44" type="18" x="43" y="49" orientation="0" mirrored="0"
-             value="0.0" label="K-YD1 Yui Driver / Schematic Diagram by u/DraftYeti5608 @ Reddit"
+    <ELEMENT id="44" type="18" x="21" y="4" orientation="0" mirrored="0" value="0.0"
+             label="K-YD1 Yui Driver / Schematic Diagram by u/DraftYeti5608 @ Reddit"
              taper="0" polarised="0" closed="1"/>
-    <ELEMENT id="45" type="18" x="48" y="51" orientation="0" mirrored="0"
-             value="0.0" label="https://www.reddit.com/r/diypedals/comments/iwk98s/schematic_kyd1_yui_driver/"
+    <ELEMENT id="45" type="18" x="26" y="6" orientation="0" mirrored="0" value="0.0"
+             label="https://www.reddit.com/r/diypedals/comments/iwk98s/schematic_kyd1_yui_driver/"
              taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="46" type="21" x="17" y="10" orientation="1" mirrored="0"
+             value="0.0" label="Vref" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="47" type="21" x="61" y="10" orientation="1" mirrored="0"
+             value="0.0" label="Vref" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="48" type="21" x="37" y="52" orientation="0" mirrored="0"
+             value="0.0" label="Vref" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="49" type="3" x="40" y="55" orientation="2" mirrored="0" value="100000.0"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="50" type="3" x="40" y="49" orientation="2" mirrored="0" value="100000.0"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="51" type="0" x="40" y="61" orientation="0" mirrored="0" value="0.0"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="52" type="8" x="43" y="49" orientation="0" mirrored="1" value="9.0"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="53" type="3" x="40" y="43" orientation="2" mirrored="0" value="100.0"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="54" type="3" x="37" y="40" orientation="3" mirrored="0" value="4500.0"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="55" type="9" x="34" y="43" orientation="0" mirrored="0" value="0.0"
+             modelId="celine:led-red" label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="56" type="0" x="34" y="49" orientation="0" mirrored="0" value="0.0"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="57" type="8" x="43" y="40" orientation="3" mirrored="1" value="9.0"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="58" type="0" x="49" y="40" orientation="3" mirrored="0" value="0.0"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="59" type="0" x="43" y="55" orientation="0" mirrored="0" value="0.0"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="60" type="4" x="46" y="49" orientation="0" mirrored="0" value="1.0e-7"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="61" type="4" x="49" y="49" orientation="0" mirrored="0" value="0.00009999999999999999"
+             label="" taper="0" polarised="1" closed="1"/>
+    <ELEMENT id="62" type="0" x="46" y="55" orientation="0" mirrored="0" value="0.0"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="63" type="0" x="49" y="55" orientation="0" mirrored="0" value="0.0"
+             label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="64" type="9" x="52" y="49" orientation="2" mirrored="0" value="0.0"
+             modelId="celine:zener-9v" label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="65" type="9" x="52" y="55" orientation="2" mirrored="0" value="0.0"
+             modelId="celine:zener-3v9" label="" taper="0" polarised="0" closed="1"/>
+    <ELEMENT id="66" type="0" x="52" y="61" orientation="0" mirrored="0" value="0.0"
+             label="" taper="0" polarised="0" closed="1"/>
     <WIRE id="1" x1="4" y1="20" x2="6" y2="20"/>
     <WIRE id="2" x1="5" y1="20" x2="5" y2="21"/>
     <WIRE id="3" x1="5" y1="25" x2="5" y2="27"/>
@@ -180,5 +218,25 @@
     <WIRE id="68" x1="87" y1="25" x2="87" y2="27"/>
     <WIRE id="69" x1="90" y1="23" x2="91" y2="23"/>
     <WIRE id="70" x1="17" y1="18" x2="17" y2="20"/>
+    <WIRE id="71" x1="40" y1="57" x2="40" y2="59"/>
+    <WIRE id="72" x1="40" y1="51" x2="40" y2="53"/>
+    <WIRE id="73" x1="39" y1="52" x2="40" y2="52"/>
+    <WIRE id="74" x1="35" y1="40" x2="34" y2="40"/>
+    <WIRE id="75" x1="34" y1="40" x2="34" y2="41"/>
+    <WIRE id="76" x1="34" y1="45" x2="34" y2="47"/>
+    <WIRE id="77" x1="39" y1="40" x2="41" y2="40"/>
+    <WIRE id="78" x1="40" y1="40" x2="40" y2="41"/>
+    <WIRE id="79" x1="40" y1="45" x2="40" y2="47"/>
+    <WIRE id="80" x1="45" y1="40" x2="47" y2="40"/>
+    <WIRE id="82" x1="43" y1="51" x2="43" y2="53"/>
+    <WIRE id="83" x1="40" y1="46" x2="52" y2="46"/>
+    <WIRE id="84" x1="43" y1="46" x2="43" y2="47"/>
+    <WIRE id="86" x1="49" y1="46" x2="49" y2="47"/>
+    <WIRE id="87" x1="46" y1="46" x2="46" y2="47"/>
+    <WIRE id="88" x1="46" y1="51" x2="46" y2="53"/>
+    <WIRE id="89" x1="49" y1="51" x2="49" y2="53"/>
+    <WIRE id="91" x1="52" y1="46" x2="52" y2="47"/>
+    <WIRE id="92" x1="52" y1="51" x2="52" y2="53"/>
+    <WIRE id="93" x1="52" y1="57" x2="52" y2="59"/>
   </SCHEMATIC>
 </CELINESCHEMATIC>
